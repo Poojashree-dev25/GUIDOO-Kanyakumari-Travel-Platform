@@ -1,0 +1,15 @@
+{
+  "name": "guidoo-kanyakumari",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GUIDOO – Premium Kanyakumari-focused travel-tech platform (Travel Smarter. Explore Deeper. Stay Safer.)",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "start:server": "npm --prefix server run start",
+    "build:client": "npm --prefix client run build",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "test:server": "npm --prefix server test"
+  }
+}
